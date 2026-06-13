@@ -2,6 +2,9 @@
 
 TypeScript + MUI app that finds safe daytime hours (UV 1-2) using Open-Meteo API.
 
+## Live Demo
+[Visit the live app](https://shade-seekers-zeta.vercel.app/)
+
 ## Features
 - UV Index forecast for any city
 - WHO scale filtering (Low UV only)  
